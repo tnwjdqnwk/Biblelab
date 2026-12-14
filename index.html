@@ -7,7 +7,7 @@
 <meta name="description" content="성경 원문·원어·주석·암송을 공부하려고 만든 앱 모음. 폰에서는 Pickle 앱으로 바로 열고, 컴퓨터에서는 파일로 내려받아 씁니다.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="성경 공부 앱 모음">
-<meta property="og:description" content="성경 원문·원어·주석·암송·퀴즈 공부 앱 8종. 폰은 Pickle 앱으로, 컴퓨터는 파일로.">
+<meta property="og:description" content="성경 원문·원어·주석·암송·퀴즈 공부 앱 7종. 폰은 Pickle 앱으로, 컴퓨터는 파일로.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,6 +96,17 @@
     font-size:12.5px;
     color:var(--ink-3);
     letter-spacing:.01em;
+  }
+  .badge{
+    display:inline-block;
+    margin-right:6px;
+    padding:2px 9px;
+    border:1px solid var(--gold-soft);
+    border-radius:999px;
+    font-size:11.5px;
+    color:var(--gold);
+    letter-spacing:.02em;
+    white-space:nowrap;
   }
   .hair{
     height:1px;margin:26px 0 0;
@@ -256,6 +267,42 @@
     border-radius:2px;
     font-size:12.8px;color:var(--ink-2);line-height:1.66;
   }
+  .jump{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-soft);white-space:nowrap}
+  .jump:hover{border-bottom-color:var(--gold)}
+  .install{
+    margin-top:34px;
+    border-top:1px solid var(--line-2);
+    padding-top:24px;
+  }
+  .install h2{
+    margin:0 0 6px;
+    font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.04em;
+  }
+  .inst{margin-top:20px;scroll-margin-top:16px}
+  #install-pc,#install-apk{scroll-margin-top:16px}
+  .inst h3{
+    margin:0 0 10px;
+    font-family:var(--serif);
+    font-size:13px;font-weight:700;letter-spacing:.06em;
+    color:var(--gold);
+  }
+  .inst ol{margin:0;padding:0;list-style:none;counter-reset:i}
+  .inst li{
+    counter-increment:i;
+    position:relative;
+    padding:0 0 11px 27px;
+    font-size:13.6px;color:var(--ink-2);line-height:1.66;
+  }
+  .inst li::before{
+    content:counter(i);
+    position:absolute;left:0;top:1px;
+    width:19px;height:19px;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:10.5px;color:var(--gold);
+    border:1px solid var(--gold-soft);border-radius:50%;
+  }
+  .inst li b{color:var(--ink);font-weight:600}
+  .small{margin:2px 0 0;font-size:11.8px;color:var(--ink-3);line-height:1.6}
   footer{
     margin-top:34px;padding-top:18px;
     border-top:1px solid var(--line-2);
@@ -264,6 +311,7 @@
   @media (min-width:600px){
     .actions{grid-template-columns:1fr 1fr}
     .btn.primary{grid-column:1 / -1}
+    .actions > .dl:only-of-type{grid-column:1 / -1}
     .card{padding:22px 22px 20px 25px}
     h3{font-size:21px}
   }
@@ -278,19 +326,19 @@
     <p class="eyebrow">Bible Study Apps</p>
     <h1>성경 공부 앱 모음</h1>
     <p class="lede">성경을 원문으로 직접 공부하려고 만든 앱들입니다. 폰에서는 Pickle 앱으로 바로 열고, 컴퓨터에서는 파일로 내려받아 씁니다.</p>
-    <p class="meta">2026년 12월 15일 · 앱 8종 · 내려받기 파일은 준비 중</p>
+    <p class="meta"><span class="badge">최근 갱신 2026-12-15</span> 앱 7종 · 받을 파일 8개</p>
     <div class="hair"></div>
   </header>
 
   <div class="section-head">
     <h2>앱</h2>
-    <span class="count">01 — 08</span>
+    <span class="count">01 — 07</span>
   </div>
   <p class="pickle-note">
     <b>「Pickle에서 열기」</b>는 폰에 Pickle 앱이 깔려 있을 때만 열립니다. 컴퓨터에서 보는 분은 아래 내려받기를 쓰시면 됩니다.
   </p>
   <p class="notice">
-    <b>내려받기 파일은 아직 올리지 않았습니다.</b> 점선으로 표시된 자리에 곧 올라갑니다. 올라오면 그 자리에서 바로 받을 수 있습니다.
+    <b>내려받기 파일은 늘 같은 이름으로 저장됩니다.</b> 새로 받으면 예전 파일에 덮어써지고, 진도·메모·책갈피는 그대로 남습니다.
   </p>
 
   <section class="apps">
@@ -311,15 +359,14 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           Pickle에서 열기
         </a>
-        <span class="dl pending" data-file="성경_원문_공부_66권_PC맥북용.zip" data-size="27.8MB" aria-disabled="true">
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EC%84%B1%EA%B2%BD_%EC%9B%90%EB%AC%B8_%EA%B3%B5%EB%B6%80_66%EA%B6%8C_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="성경_원문_공부_66권_PC맥북용.zip" data-size="27.8MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP</span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
+          <span class="size">27.8MB</span></a>
       </div>
-      <p class="foot-note">압축을 풀면 폴더째 들어 있습니다. HTML만 꺼내면 66권 본문이 열리지 않습니다.</p>
+      <p class="foot-note">압축을 풀면 폴더째 들어 있습니다. HTML만 꺼내면 66권 본문이 열리지 않습니다. · <a class="jump" href="#install-pc">설치 안내 보기</a></p>
     </article>
 
     <!-- 02 개혁주의 주석 대조 -->
@@ -338,15 +385,20 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           Pickle에서 열기
         </a>
-        <span class="dl pending" data-file="개혁주의_주석_대조_66권_PC맥북용.zip" data-size="98.2MB" aria-disabled="true">
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_66%EA%B6%8C_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="개혁주의_주석_대조_66권_PC맥북용.zip" data-size="48.3MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP</span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
+          <span class="size">48.3MB</span></a>
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_%ED%95%9C%EA%B5%AD%EC%96%B4%EB%B2%88%EC%97%AD.zip" data-file="개혁주의_주석_대조_한국어번역.zip" data-size="49.9MB">
+          <span class="l">
+            <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+            <span>한국어 번역 ZIP <span class="stamp">함께 풀기</span></span>
+          </span>
+          <span class="size">49.9MB</span></a>
       </div>
-      <p class="foot-note">주석 원문과 한국어 번역을 모두 담아 파일이 큽니다. 압축을 풀면 약 300MB입니다.</p>
+      <p class="foot-note">한국어로 읽으려면 두 ZIP을 받아 <b>같은 폴더에</b> 풀어 주세요. 압축을 풀면 합쳐 약 300MB입니다. · <a class="jump" href="#install-pc">설치 안내 보기</a></p>
     </article>
 
     <!-- 03 성경 원어 노트 -->
@@ -365,29 +417,26 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           Pickle에서 열기
         </a>
-        <span class="dl pending" data-file="성경_원어_노트_PC맥북용.zip" data-size="6.5MB" aria-disabled="true">
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EC%84%B1%EA%B2%BD_%EC%9B%90%EC%96%B4_%EB%85%B8%ED%8A%B8_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="성경_원어_노트_PC맥북용.zip" data-size="6.5MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP</span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
-        <span class="dl pending" data-file="성경_원어_노트_음성내장_합본.zip" data-size="6.4MB" aria-disabled="true">
+          <span class="size">6.5MB</span></a>
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EC%84%B1%EA%B2%BD_%EC%9B%90%EC%96%B4_%EB%85%B8%ED%8A%B8_%EC%9D%8C%EC%84%B1%EB%82%B4%EC%9E%A5_%ED%95%A9%EB%B3%B8.zip" data-file="성경_원어_노트_음성내장_합본.zip" data-size="6.4MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>음성 내장 합본 ZIP</span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
-        <span class="dl pending" data-file="성경_원어_노트.apk" data-size="6.9MB" aria-disabled="true">
+          <span class="size">6.4MB</span></a>
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%EC%84%B1%EA%B2%BD_%EC%9B%90%EC%96%B4_%EB%85%B8%ED%8A%B8.apk" data-file="성경_원어_노트.apk" data-size="6.9MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>안드로이드 APK <span class="stamp">12.13 판</span></span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
+          <span class="size">6.9MB</span></a>
       </div>
-      <p class="foot-note">합본은 파일 하나로 끝나 아이폰·아이패드에 편합니다. APK는 폰에 바로 설치하는 판으로, HTML보다 내용이 조금 이전입니다.</p>
+      <p class="foot-note">합본은 파일 하나로 끝나 아이폰·아이패드에 편합니다. APK는 폰에 바로 설치하는 판으로, HTML보다 내용이 조금 이전입니다. · <a class="jump" href="#install-pc">PC 설치 안내</a> · <a class="jump" href="#install-apk">APK 설치 안내</a></p>
     </article>
 
     <!-- 04 원어 단어 카드 -->
@@ -426,21 +475,20 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           Pickle에서 열기
         </a>
-        <span class="dl pending" data-file="헬라어_히브리어_쌩기초_문법_PC맥북용.zip" data-size="56KB" aria-disabled="true">
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%ED%97%AC%EB%9D%BC%EC%96%B4_%ED%9E%88%EB%B8%8C%EB%A6%AC%EC%96%B4_%EC%8C%A9%EA%B8%B0%EC%B4%88_%EB%AC%B8%EB%B2%95_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="헬라어_히브리어_쌩기초_문법_PC맥북용.zip" data-size="56KB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP</span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
-        <span class="dl pending" data-file="헬라어_히브리어_쌩기초_문법.apk" data-size="470KB" aria-disabled="true">
+          <span class="size">56KB</span></a>
+        <a class="dl" href="https://github.com/tnwjdqnwk/Biblelab/releases/download/latest/%ED%97%AC%EB%9D%BC%EC%96%B4_%ED%9E%88%EB%B8%8C%EB%A6%AC%EC%96%B4_%EC%8C%A9%EA%B8%B0%EC%B4%88_%EB%AC%B8%EB%B2%95.apk" data-file="헬라어_히브리어_쌩기초_문법.apk" data-size="470KB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>안드로이드 APK <span class="stamp">12.13 판</span></span>
           </span>
-          <span class="size">준비 중</span>
-        </span>
+          <span class="size">470KB</span></a>
       </div>
+      <p class="foot-note">PC 판은 압축을 풀어 HTML을 열고, APK는 폰에 설치합니다. · <a class="jump" href="#install-pc">PC 설치 안내</a> · <a class="jump" href="#install-apk">APK 설치 안내</a></p>
     </article>
 
     <!-- 06 성경 구절 암송 -->
@@ -482,44 +530,34 @@
       </div>
     </article>
 
-    <!-- 08 HTML 쌩기초 -->
-    <article class="card">
-      <div class="card-head">
-        <span class="no">08</span>
-        <div>
-          <h3>HTML 쌩기초</h3>
-          <p class="desc">HTML과 CSS를 브라우저에서 바로 쳐 보며 배웁니다.</p>
-          <p class="spec">7강 + CSS 4강 · 실시간 미리보기 · 실습 미션 5종 자동 채점 · 태그 치트시트</p>
-        </div>
-        <span class="emoji">💻</span>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="pickle://mini-app?id=4833de00-aa92-4a72-a5e8-8d7eafef7c92">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-          Pickle에서 열기
-        </a>
-        <span class="dl pending" data-file="HTML_쌩기초_공부_PC맥북용.zip" data-size="32KB" aria-disabled="true">
-          <span class="l">
-            <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
-            <span>PC·맥북용 ZIP</span>
-          </span>
-          <span class="size">준비 중</span>
-        </span>
-      </div>
-    </article>
-
   </section>
 
-  <section class="guide">
-    <h2>받은 파일 쓰는 법</h2>
-    <ol>
-      <li>내려받은 <b>ZIP 파일의 압축을 폴더째</b> 풉니다.</li>
-      <li>폴더 안의 <b>HTML 파일을 두 번 눌러</b> 엽니다. 크롬이나 엣지를 권합니다.</li>
-      <li>새 판이 나오면 <b>이 페이지에서 다시 받아 그 폴더에 덮어</b>씁니다. 진도·메모·책갈피는 그대로 남습니다.</li>
-    </ol>
+  <section class="install" id="install">
+    <h2>설치 안내</h2>
+
+    <div class="inst" id="install-pc">
+      <h3>PC·맥북 (ZIP)</h3>
+      <ol>
+        <li>내려받은 <b>ZIP의 압축을 폴더째</b> 풉니다. HTML 한 파일만 꺼내면 66권 자료가 열리지 않습니다.</li>
+        <li>폴더 안의 <b>HTML 파일을 두 번 눌러</b> 엽니다. <b>크롬이나 엣지</b>를 권합니다. <b>인터넷 없이</b> 열립니다.</li>
+        <li>새 판이 나오면 이 페이지에서 다시 받아 <b>그 폴더에 덮어</b>씁니다. 진도·메모·책갈피는 그대로 남습니다.</li>
+      </ol>
+    </div>
+
+    <div class="inst" id="install-apk">
+      <h3>안드로이드 (APK)</h3>
+      <ol>
+        <li>APK를 폰으로 옮깁니다. 이 페이지를 폰에서 열었다면 이미 내려받은 상태입니다. ZIP으로 받았다면 압축을 풀어 APK를 꺼냅니다.</li>
+        <li>폰 설정 → 보안 → <b>출처를 알 수 없는 앱 설치 허용</b>에서 파일 관리자나 크롬을 허용합니다.</li>
+        <li>내려받은 <b>APK를 눌러 설치</b>합니다. 위에 덮어 설치해도 메모·책갈피·진도는 그대로 남습니다.</li>
+        <li><b>발음까지 들으려면</b> 폰 설정 → 일반 → 텍스트 음성 변환(TTS) → 선호 엔진을 <b>Speech Recognition &amp; Synthesis(Google)</b>로 바꾸고, 같은 화면의 <b>음성 데이터 설치</b>에서 <b>그리스어·히브리어</b>를 설치합니다.</li>
+        <li>앱에 심어 둔 <b>내장 음성</b>(알파벳 51자·핵심 900단어)은 위 과정 없이도 바로 납니다.</li>
+      </ol>
+      <p class="small">기기마다 메뉴 이름이 조금 다릅니다. (삼성: 설정 → 일반 → 텍스트 음성 변환)</p>
+    </div>
+
     <p class="note">
-      모든 파일은 인터넷 없이 열립니다. 메모와 진도는 그 컴퓨터의 브라우저에만 저장되어, 폴더를 다른 사람에게 보내도 내 메모는 보이지 않습니다.<br>
-      안드로이드 APK는 폰에서 내려받아 실행하면 설치됩니다(설정 → 보안 → 출처를 알 수 없는 앱 설치 허용).
+      메모와 진도는 그 컴퓨터·폰의 브라우저에만 저장되어, 폴더를 다른 사람에게 보내도 내 메모는 보이지 않습니다.
     </p>
   </section>
 
