@@ -380,7 +380,7 @@
       <h2 id="bulk-title">한 번에 받기</h2>
       <span class="bulk-total" id="bulk-total">APK 9종 · PC·맥북 9종</span>
     </div>
-    <p class="bulk-lede">앱마다 하나씩 받지 않고, 아홉 앱을 <b>ZIP 9개가 든 모음 ZIP 하나</b>로 받습니다. 이 페이지가 파일을 차례로 받아 브라우저 안에서 묶어 저장합니다.</p>
+    <p class="bulk-lede">앱마다 하나씩 받지 않고, 아홉 앱을 <b>ZIP 하나</b>로 받습니다. APK는 <b>압축을 한 번만 풀면 설치 파일(.apk) 9개</b>가 바로 나오고, PC·맥북용은 앱마다 ZIP이 든 모음 ZIP입니다. 이 페이지가 파일을 차례로 받아 브라우저 안에서 묶어 저장합니다.</p>
     <div class="bulk-actions">
       <button class="bulk-btn" type="button" data-bulk="apk" data-idle="ZIP 하나로 묶어 저장 · 약 155MB">
         <span class="t">📦 모든 APK 한 번에 받기 <span class="n">(9종)</span></span>
@@ -393,7 +393,7 @@
         <span class="bar" aria-hidden="true"><i></i></span>
       </button>
     </div>
-    <p class="bulk-note">두 묶음 모두 140MB가 넘습니다. PC·맥북에서 받는 것을 권하고, 받는 동안 페이지를 닫지 마세요. 안에 든 ZIP은 이미 압축된 파일이라 다시 압축하지 않고 그대로 담습니다.</p>
+    <p class="bulk-note">두 묶음 모두 140MB가 넘습니다. PC·맥북에서 받는 것을 권하고, 받는 동안 페이지를 닫지 마세요. 담는 것은 이미 압축된 파일이라 다시 압축하지는 않습니다. APK는 받는 김에 안쪽 ZIP을 풀어 설치 파일만 담습니다.</p>
   </section>
 
   <div class="section-head">
@@ -668,8 +668,8 @@
         <span class="no">09</span>
         <div>
           <h3>중국어 성경</h3>
-          <p class="desc">和合本 본문을 번체·간체, 병음, 직역, 개역한글과 나란히 읽고, 절마다 🔊로 듣습니다.</p>
-          <p class="spec">66권 · 병음 · 직역 · 개역한글 · 사전(辭典) · 🔊 음성 듣기</p>
+          <p class="desc">和合本 본문을 번체·간체, 병음, 직역, 개역한글과 나란히 읽습니다.</p>
+          <p class="spec">66권 · 병음 · 직역 · 개역한글 · 사전(辭典)</p>
         </div>
         <span class="emoji">📜</span>
       </div>
@@ -678,18 +678,18 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           Pickle에서 열기
         </a>
-        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%A4%91%EA%B5%AD%EC%96%B4_%EC%84%B1%EA%B2%BD_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="중국어_성경_PC맥북용.zip" data-size="6.6MB">
+        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%A4%91%EA%B5%AD%EC%96%B4_%EC%84%B1%EA%B2%BD_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip" data-file="중국어_성경_PC맥북용.zip" data-size="5.9MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP</span>
           </span>
-          <span class="size">6.6MB</span></a>
-        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%A4%91%EA%B5%AD%EC%96%B4_%EC%84%B1%EA%B2%BD_APK.zip" data-file="중국어_성경_APK.zip" data-size="6.9MB">
+          <span class="size">5.9MB</span></a>
+        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%A4%91%EA%B5%AD%EC%96%B4_%EC%84%B1%EA%B2%BD_APK.zip" data-file="중국어_성경_APK.zip" data-size="6.4MB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>안드로이드 APK <span class="stamp">압축 풀면 APK</span></span>
           </span>
-          <span class="size">6.9MB</span></a>
+          <span class="size">6.4MB</span></a>
       </div>
       <p class="foot-note">압축을 풀고 <b>중국어_성경.html</b>을 열면 됩니다. 서버 없이, 인터넷 없이 열립니다. · <a class="jump" href="#install-apk">APK 설치 안내</a></p>
     </article>
@@ -837,6 +837,72 @@
     return c >>> 0;
   }
 
+  /* ── 안쪽 ZIP 벗기기 ──
+     모음 ZIP에는 「…_APK.zip」이 아니라 그 안의 설치 파일(.apk) 9개를 담습니다.
+     그래서 받은 zip에서 .apk 항목 하나를 찾아 꺼냅니다. 압축 방식 0(무압축)이면 그대로 잘라 쓰고,
+     8(DEFLATE)이면 브라우저 기본 DecompressionStream으로 풉니다. */
+  var TD = window.TextDecoder ? new TextDecoder('utf-8') : null;
+
+  function extractApk(buf){
+    if(!TD) return Promise.reject(new Error('TextDecoder 없음'));
+    var v = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+    var len = buf.byteLength, eocd = -1, i;
+    var floor = Math.max(0, len - 22 - 65535);
+    for(i = len - 22; i >= floor; i--){
+      if(v.getUint32(i, true) === 0x06054b50){ eocd = i; break; }
+    }
+    if(eocd < 0) return Promise.reject(new Error('ZIP 끝 기록 없음'));
+    var count = v.getUint16(eocd + 10, true);
+    var p = v.getUint32(eocd + 16, true);
+    var pick = null;
+    for(i = 0; i < count && p + 46 <= len; i++){
+      if(v.getUint32(p, true) !== 0x02014b50) break;
+      var nlen = v.getUint16(p + 28, true), elen = v.getUint16(p + 30, true), clen = v.getUint16(p + 32, true);
+      var nm = TD.decode(buf.subarray(p + 46, p + 46 + nlen));
+      if(!pick && /\.apk$/i.test(nm)){
+        pick = {
+          name: nm.split('/').pop(),
+          method: v.getUint16(p + 10, true),
+          crc: v.getUint32(p + 16, true),
+          csize: v.getUint32(p + 20, true),
+          usize: v.getUint32(p + 24, true),
+          at: v.getUint32(p + 42, true)
+        };
+      }
+      p += 46 + nlen + elen + clen;
+    }
+    if(!pick) return Promise.reject(new Error('.apk 항목 없음'));
+    if(pick.csize === 0xFFFFFFFF || pick.usize === 0xFFFFFFFF) return Promise.reject(new Error('ZIP64'));
+    if(v.getUint32(pick.at, true) !== 0x04034b50) return Promise.reject(new Error('ZIP 머리 없음'));
+    var start = pick.at + 30 + v.getUint16(pick.at + 26, true) + v.getUint16(pick.at + 28, true);
+    var body = buf.subarray(start, start + pick.csize);
+    if(pick.method === 0){
+      return Promise.resolve({ name: pick.name, data: body, crc: pick.crc, size: pick.usize });
+    }
+    if(pick.method !== 8 || !window.DecompressionStream || !window.Blob || !window.Response){
+      return Promise.reject(new Error('압축 방식 ' + pick.method));
+    }
+    var stream = new Blob([body]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    return new Response(stream).arrayBuffer().then(function(ab){
+      var u8 = new Uint8Array(ab);
+      var crc = pick.crc;
+      if(u8.length !== pick.usize) crc = (crcStep(0xFFFFFFFF, u8) ^ 0xFFFFFFFF) >>> 0;
+      return { name: pick.name, data: u8, crc: crc, size: u8.length };
+    });
+  }
+
+  function joinChunks(chunks, size){
+    var out = new Uint8Array(size), p = 0;
+    for(var i = 0; i < chunks.length; i++){ out.set(chunks[i], p); p += chunks[i].length; }
+    return out;
+  }
+
+  /* 안쪽 이름이 깨져 읽히면 바깥 zip 이름에서 만든다(성경_원문_공부_APK.zip → 성경_원문_공부.apk). */
+  function apkName(item, got){
+    if(got && got.indexOf('\uFFFD') < 0) return got;
+    return item.name.replace(/_APK\.zip$/i, '.apk');
+  }
+
   var NOW = new Date();
   var DOS_TIME = (NOW.getHours() << 11) | (NOW.getMinutes() << 5) | (NOW.getSeconds() >> 1);
   var DOS_DATE = ((NOW.getFullYear() - 1980) << 9) | ((NOW.getMonth() + 1) << 5) | NOW.getDate();
@@ -933,7 +999,7 @@
     var n = b.querySelector('.n');
     if(n) n.textContent = '(' + list.length + '종)';
     var total = list.reduce(function(s, x){ return s + x.bytes; }, 0);
-    var text = 'ZIP 하나로 묶어 저장 · 약 ' + human(total);
+    var text = (kind === 'apk' ? 'APK 9개를 ZIP 하나로 ' : 'ZIP 하나로 묶어 저장 ') + '· 약 ' + human(total);
     b.setAttribute('data-idle', text);
     b.setAttribute('data-total', total);
     var s = b.querySelector('.s');
@@ -1040,7 +1106,7 @@
       stop();
       btn.classList.add('done');
       if(bar) bar.style.width = '100%';
-      sub.textContent = '저장 완료 · ' + human(blob.size) + ' · ZIP ' + central.length + '개';
+      sub.textContent = '저장 완료 · ' + human(blob.size) + ' · ' + (kind === 'apk' ? 'APK ' : 'ZIP ') + central.length + '개';
       reset(20000);
     }
 
@@ -1053,19 +1119,43 @@
       reset(10000);
     }
 
+    function add(name, data, crc, size){
+      parts.push(localHeader(name, crc, size));
+      parts.push(data instanceof Blob ? data : new Blob([data]));
+      central.push(centralHeader(name, crc, size, offset));
+      offset += 30 + enc.encode(name).length + size;
+      done += size;
+      idx++;
+      paint(0);
+      setTimeout(step, 0);
+    }
+
     function step(){
       if(idx >= list.length){ finish(); return; }
       var item = list[idx];
       fetchItem(item, paint, function(err, res){
         if(err){ failed(err, item); return; }
-        parts.push(localHeader(item.name, res.crc, res.size));
-        parts.push(new Blob(res.chunks));
-        central.push(centralHeader(item.name, res.crc, res.size, offset));
-        offset += 30 + enc.encode(item.name).length + res.size;
-        done += res.size;
-        idx++;
-        paint(0);
-        setTimeout(step, 0);
+        if(kind !== 'apk'){
+          parts.push(localHeader(item.name, res.crc, res.size));
+          parts.push(new Blob(res.chunks));
+          central.push(centralHeader(item.name, res.crc, res.size, offset));
+          offset += 30 + enc.encode(item.name).length + res.size;
+          done += res.size;
+          idx++;
+          paint(0);
+          setTimeout(step, 0);
+          return;
+        }
+        /* APK는 zip을 담지 않고 그 안의 설치 파일(.apk)만 담는다 — 한 번만 풀면 되도록 */
+        var buf = joinChunks(res.chunks, res.size), zipCrc = res.crc, zipSize = res.size;
+        res.chunks = null;
+        sub.textContent = Math.min(idx + 1, list.length) + '/' + list.length + ' 푸는 중…';
+        extractApk(buf).then(function(apk){
+          add(apkName(item, apk.name), apk.data, apk.crc, apk.size);
+        }).catch(function(e){
+          if(window.console) console.error('APK 꺼내지 못해 zip 그대로 담습니다', item.name, e);
+          add(item.name, buf, zipCrc, zipSize);
+        });
       });
     }
 
