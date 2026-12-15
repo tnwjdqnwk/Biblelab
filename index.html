@@ -129,7 +129,7 @@
   }
   .pickle-note b{color:var(--ink-2);font-weight:600}
 
-  .apps{display:grid;gap:14px}
+  .apps{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 
   .card{
     position:relative;
@@ -179,7 +179,8 @@
     line-height:1.55;
   }
 
-  .actions{display:grid;gap:7px;margin-top:15px}
+  .actions{display:grid;gap:7px;margin-top:15px;grid-template-columns:minmax(0,1fr)}
+  .actions > .dl{min-width:0}
   .btn{
     display:flex;align-items:center;justify-content:center;gap:8px;
     min-height:46px;padding:12px 14px;
@@ -352,7 +353,7 @@
     text-align:center;font-size:11.8px;color:var(--ink-3);line-height:1.7;
   }
   @media (min-width:600px){
-    .actions{grid-template-columns:1fr 1fr}
+    .actions{grid-template-columns:1fr 1fr;min-width:0}
     .btn.primary{grid-column:1 / -1}
     .bulk-actions{grid-template-columns:1fr 1fr}
     .bulk{padding:18px 18px 17px}
