@@ -63,8 +63,15 @@
     font-size:15px;
     line-height:1.62;
     -webkit-font-smoothing:antialiased;
+    word-break:keep-all;          /* ZIP·을, APK·를 처럼 어절 중간에서 끊기지 않게 */
+    overflow-wrap:break-word;
   }
   .wrap{max-width:760px;margin:0 auto;padding:0 18px 64px}
+  .nb{white-space:nowrap}
+  .parts-links{margin:8px 2px 0;font-size:11.5px;line-height:1.75;color:var(--ink-3)}
+  .parts-links a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
+  .parts-links .pl-label{font-weight:600;color:var(--ink-2);margin-right:4px}
+  .parts-links .pl-note{color:var(--ink-3)}
 
   .top-rule{height:3px;background:linear-gradient(90deg,transparent,var(--gold-soft) 18%,var(--gold) 50%,var(--gold-soft) 82%,transparent)}
   header{padding:34px 0 6px;text-align:center}
@@ -402,7 +409,7 @@
     <span class="count">01 — 09</span>
   </div>
   <p class="pickle-note">
-    컴퓨터에서는 <b>PC·맥북용 ZIP</b>을, 폰에서는 <b>안드로이드 APK</b>를 내려받아 쓰시면 됩니다. 받은 파일을 여는 방법은 맨 아래 <a class="jump" href="#install-pc">설치 안내</a>에 있습니다.
+    컴퓨터에서는 <span class="nb"><b>PC·맥북용 ZIP</b>을</span>, 폰에서는 <span class="nb"><b>안드로이드 APK</b>를</span> 내려받아 쓰시면 됩니다. 받은 파일을 여는 방법은 맨 아래 <a class="jump" href="#install-pc">설치 안내</a>에 있습니다.
   </p>
 
   <section class="apps">
@@ -447,13 +454,13 @@
         <span class="emoji">📚</span>
       </div>
       <div class="actions">
-        <a class="dl asm" href="#" data-file="개혁주의_주석_대조_PC맥북용.zip" data-size="97.6MB" data-bytes="102318025" data-parts="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part1,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part2,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part3">
+        <a class="dl asm" href="#" data-file="개혁주의_주석_대조_PC맥북용.zip" data-size="97.6MB" data-bytes="102318336" data-parts="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part1,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part2,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_PC%EB%A7%A5%EB%B6%81%EC%9A%A9.zip.part3">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>PC·맥북용 ZIP <span class="stamp">한 파일로 저장</span></span>
           </span>
           <span class="size">97.6MB</span></a>
-        <a class="dl asm" href="#" data-file="개혁주의_주석_대조_APK.zip" data-size="101.3MB" data-bytes="106225310" data-parts="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part1,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part2,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part3">
+        <a class="dl asm" href="#" data-file="개혁주의_주석_대조_APK.zip" data-size="101.3MB" data-bytes="106225689" data-parts="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part1,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part2,https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EA%B0%9C%ED%98%81%EC%A3%BC%EC%9D%98_%EC%A3%BC%EC%84%9D_%EB%8C%80%EC%A1%B0_APK.zip.part3">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>안드로이드 APK <span class="stamp">v2.0</span></span>
@@ -621,12 +628,12 @@
             <span>PC·맥북용 ZIP</span>
           </span>
           <span class="size">79KB</span></a>
-        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%84%B1%EA%B2%BD_%EC%83%81%EC%8B%9D_%ED%80%B4%EC%A6%88_APK.zip" data-file="성경_상식_퀴즈_APK.zip" data-size="477KB">
+        <a class="dl" href="https://raw.githubusercontent.com/tnwjdqnwk/Biblelab/assets/%EC%84%B1%EA%B2%BD_%EC%83%81%EC%8B%9D_%ED%80%B4%EC%A6%88_APK.zip" data-file="성경_상식_퀴즈_APK.zip" data-size="476KB">
           <span class="l">
             <svg class="arw" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
             <span>안드로이드 APK <span class="stamp">v1.1</span> <span class="stamp">압축 풀면 APK</span></span>
           </span>
-          <span class="size">477KB</span></a>
+          <span class="size">476KB</span></a>
       </div>
       <p class="foot-note">압축을 풀고 HTML을 열면 <b>파이썬 없이</b> 바로 풀립니다. 틀린 문제는 그 컴퓨터·폰에만 쌓입니다. · <a class="jump" href="#install-apk">APK 설치 안내</a></p>
     </article>
@@ -721,11 +728,47 @@
     setTimeout(function(){ URL.revokeObjectURL(a.href); }, 120000);
   }
 
+  /* 조각을 직접 받을 수 있는 길도 함께 둡니다.
+     - 휴대폰 메모리가 모자라 이어 붙이기가 실패할 때
+     - 브라우저가 fetch·Blob 을 막았을 때
+     조각 파일 주소를 그대로 눌러 받은 뒤, 컴퓨터에서 이어 붙이면 됩니다. */
+  function addParts(el, urls, name){
+    if(el.getAttribute('data-parts-shown')) return;
+    el.setAttribute('data-parts-shown', '1');
+    var p = document.createElement('p');
+    p.className = 'parts-links';
+    var label = document.createElement('span');
+    label.className = 'pl-label';
+    label.textContent = urls.length > 1 ? '저장이 안 되면' : '직접 받기';
+    p.appendChild(label);
+    urls.forEach(function(u, i){
+      var a = document.createElement('a');
+      a.href = u;
+      a.setAttribute('download', (name || 'file') + '.part' + (i + 1));
+      a.setAttribute('rel', 'noopener');
+      a.textContent = (urls.length > 1 ? ('조각 ' + (i + 1) + '/' + urls.length) : '파일');
+      p.appendChild(a);
+      if(i < urls.length - 1) p.appendChild(document.createTextNode(' · '));
+    });
+    if(urls.length > 1){
+      var note = document.createElement('span');
+      note.className = 'pl-note';
+      note.textContent = ' — 조각을 차례로 받은 뒤 컴퓨터에서 이어 붙이세요.';
+      p.appendChild(note);
+    }
+    el.parentNode.insertBefore(p, el.nextSibling);
+  }
+
   function run(el){
     var urls = (el.getAttribute('data-parts') || '').split(',').filter(Boolean);
     var name = el.getAttribute('data-file');
     var total = parseInt(el.getAttribute('data-bytes') || '0', 10);
     if(!urls.length){ setSize(el, '준비 안 됨'); return; }
+    if(!window.fetch || !window.Blob || !window.TextEncoder){
+      setSize(el, '직접 받아 주세요');
+      addParts(el, urls, name);
+      return;
+    }
     el.classList.add('busy');
     setSize(el, '0%');
     var chunks = [], got = 0, i = 0;
@@ -751,17 +794,28 @@
       else setSize(el, (got / 1048576).toFixed(1) + 'MB');
     }
     function finish(){
+      /* 조각이 덜 왔거나 더 왔으면 깨진 ZIP을 저장하지 않습니다. */
+      if(total > 0 && got !== total){
+        fail(new Error('byte mismatch: got ' + got + ' / ' + total), '받은 크기가 맞지 않습니다 (' + (got/1048576).toFixed(1) + 'MB / ' + (total/1048576).toFixed(1) + 'MB)');
+        return;
+      }
       setSize(el, '저장');
-      save(new Blob(chunks, {type:'application/zip'}), name);
+      try{
+        save(new Blob(chunks, {type:'application/zip'}), name);
+      }catch(err){
+        fail(err, '저장하지 못했습니다');
+        return;
+      }
       el.classList.remove('busy');
       setTimeout(function(){ setSize(el, el.getAttribute('data-size')); }, 4000);
     }
-    function fail(e){
+    function fail(e, why){
       console.error(e);
       el.classList.remove('busy');
       el.classList.add('fail');
-      setSize(el, '다시 눌러 주세요');
-      setTimeout(function(){ el.classList.remove('fail'); setSize(el, el.getAttribute('data-size')); }, 6000);
+      setSize(el, why || '다시 눌러 주세요');
+      addParts(el, urls, name);          /* 실패하면 조각 직접 받기 길을 펼칩니다 */
+      setTimeout(function(){ el.classList.remove('fail'); setSize(el, el.getAttribute('data-size')); }, 8000);
     }
     next();
   }
@@ -988,7 +1042,14 @@
   function fetchItem(item, onBytes, cb){
     var i = 0, chunks = [], crc = 0xFFFFFFFF, size = 0;
     function part(){
-      if(i >= item.urls.length) return cb(null, { chunks: chunks, crc: (crc ^ 0xFFFFFFFF) >>> 0, size: size });
+      if(i >= item.urls.length){
+        /* 조각을 다 받은 뒤 크기가 맞는지 확인한다 — 모자라면 깨진 ZIP을 담지 않는다. */
+        if(item.bytes && size !== item.bytes){
+          cb(new Error(item.name + ' 크기가 맞지 않습니다 (' + size + ' / ' + item.bytes + ')'));
+          return;
+        }
+        return cb(null, { chunks: chunks, crc: (crc ^ 0xFFFFFFFF) >>> 0, size: size });
+      }
       var url = item.urls[i++], attempt = 0;
       (function go(){
         attempt++;
@@ -1080,7 +1141,7 @@
       stop();
       btn.classList.add('fail');
       if(bar) bar.style.width = '0%';
-      sub.textContent = '받지 못했습니다 · 다시 눌러 주세요';
+      sub.textContent = (item ? item.name.replace(/_(PC맥북용|APK)\.zip$/,'') + ' — ' : '') + '받지 못했습니다 · 그 앱 카드의 조각 링크로 받아 보세요';
       reset(10000);
     }
 
